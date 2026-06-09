@@ -1,0 +1,16 @@
+Jane Pilot — Senior Software Engineer
+
+Education:
+- B.S. Computer Science, MIT, 2018
+- M.S. Distributed Systems, Stanford, 2020
+
+Work Experience:
+- TechCorp (2022–2025): Led infrastructure team through major cloud migration to AWS.
+- StartupXYZ (2020–2022): Built real-time data pipelines processing 10M events/day.
+- Google (2018–2020): Backend engineer on search indexing team.
+
+Skills: Python, Go, Kubernetes, Terraform, PostgreSQL, WebSockets, LangChain.
+
+Notable Projects:
+- Designed fault-tolerant WebSocket gateway serving 50k concurrent connections.
+- Open-source contributor to neon-postgres agent skills.
