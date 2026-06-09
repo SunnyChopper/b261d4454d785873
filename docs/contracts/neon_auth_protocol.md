@@ -13,15 +13,19 @@ Reconstruct: sort fragments by `timestamp` ascending, join `word` values with sp
 ### Agent → NEON
 
 **enter_digits** (keypad / frequency / math):
+
 ```json
 { "type": "enter_digits", "digits": "<string>" }
 ```
+
 Include `#` at end when prompt says "followed by the pound key."
 
 **speak_text** (voice / crew / knowledge archive):
+
 ```json
 { "type": "speak_text", "text": "<string>" }
 ```
+
 Max 256 characters. Respect explicit length requirements.
 
 ### Terminal Messages
@@ -31,13 +35,15 @@ Max 256 characters. Respect explicit length requirements.
 
 ## Checkpoint Types
 
-| Type | Response Mode | Notes |
-|------|---------------|-------|
-| Signal Handshake & Vessel ID | `enter_digits` | Frequency selection; Neon Code + `#` |
-| Computational Assessments | `enter_digits` | JS-style math with `Math.floor`; use tool, not mental math |
-| Knowledge Archive Query | `speak_text` | Wikipedia REST `/page/summary/<title>`, Nth word (1-based) |
-| Crew Manifest Transmissions | `speak_text` | From resume; respect character length limits |
-| Transmission Verification | `speak_text` | Recall word from earlier crew answer; requires session memory |
+
+| Type                         | Response Mode  | Notes                                                         |
+| ---------------------------- | -------------- | ------------------------------------------------------------- |
+| Signal Handshake & Vessel ID | `enter_digits` | Frequency selection; Neon Code + `#`                          |
+| Computational Assessments    | `enter_digits` | JS-style math with `Math.floor`; use tool, not mental math    |
+| Knowledge Archive Query      | `speak_text`   | Wikipedia REST `/page/summary/<title>`, Nth word (1-based)    |
+| Crew Manifest Transmissions  | `speak_text`   | From resume; respect character length limits                  |
+| Transmission Verification    | `speak_text`   | Recall word from earlier crew answer; requires session memory |
+
 
 ## Ordering
 
